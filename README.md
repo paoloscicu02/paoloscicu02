@@ -1,12 +1,9 @@
-Ciao, sono Paolo 👋
+Studente di Informatica all'Università di Bari.
 
-Studente di Informatica @ Università di Bari, prossimo alla laurea.
-🧠 Mi interessano recupero delle informazioni e sistemi intelligenti
+🧠 Interessato a information retrival e sistemi intelligenti.
 
+Python · Java · C · C++ · SQL
 
-Stack: Python · Java · C · C++ · SQL
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,mysql,git" alt="skills"/>
-</p>
-🚀 Progetto in team: Elon And Martians — avventura testuale in Java
+**Altri Progetti didattici** (che non figurano tra i miei repository)
+- [Elon And Martians](https://github.com/angpolito/ElonAndMartians) — avventura testuale in Java (progetto di team)
+- [Progetto Allen](https://github.com/softeng2324-inf-uniba/progetto-allen) — Ingegneria del software (progetto di team)
